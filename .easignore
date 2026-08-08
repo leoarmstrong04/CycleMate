@@ -1,0 +1,9 @@
+﻿.expo
+.vscode
+.git
+node_modules
+android
+ios
+dist
+build
+*.log
